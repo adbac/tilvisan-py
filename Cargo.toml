@@ -12,4 +12,4 @@ tilvisan = "0.2.0"
 
 [dependencies.pyo3]
 version = "0.30.1"
-features = ["abi3-py310", "experimental-inspect"]
+features = ["experimental-inspect"]
